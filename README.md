@@ -76,7 +76,7 @@ WHERE login_time > '18:00' AND success = 0;
 
 ## 👤 Author
 
-**Mohamed Kotb**: aspiring IT Support / Cybersecurity professional
+**Mohamed Kotb**: aspiring Red Team operator & Ethical Hacker
 🔗 [LinkedIn](https://www.linkedin.com/in/mohamed-kotb-a13607444) · 💻 [GitHub](https://github.com/mohamedkotb-dev)
 
 *Completed as part of the Google Cybersecurity Certificate (Coursera). The database and data in this lab are a training scenario.*
